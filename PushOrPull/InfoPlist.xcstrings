@@ -1,0 +1,185 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "Bundle display name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "PushOrPull"
+          }
+        }
+      }
+    },
+    "CFBundleName": {
+      "comment": "Bundle name",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "PushOrPull"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "comment": "Privacy - Camera Usage Description",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "امسح باركود الطعام على جهازك. لا تُرفع صور الكاميرا."
+          }
+        },
+        "az": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qida barkodlarını cihazında skan et. Kamera görüntüləri yüklənmir."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan food barcodes on your device. Camera images are not uploaded."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escanea códigos de alimentos en tu dispositivo. No se suben imágenes."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scansiona codici alimentari sul dispositivo. Le immagini non vengono caricate."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сканируйте штрихкоды еды на устройстве. Изображения камеры не загружаются."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besin barkodlarını cihazında tara. Kamera görüntüleri yüklenmez."
+          }
+        }
+      }
+    },
+    "NSHealthShareUsageDescription": {
+      "comment": "Privacy - Health Share Usage Description",
+      "extractionState": "extracted_with_value",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "PushOrPull reads your daily steps and active energy only with your permission."
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find nearby gyms, or record a walking route when you start it. Saved routes stay on your device until you delete them."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yakındaki salonları bulmak veya sen başlattığında yürüyüş rotası kaydetmek için konumunu kullanır. Rotalar sen silene kadar cihazında saklanır."
+          }
+        },
+        "az": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yaxındakı zalları tapmaq və ya sən başlatdıqda gəzinti marşrutu qeyd etmək üçün məkanını istifadə edir. Marşrutlar sən silənədək cihazında saxlanılır."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Геопозиция нужна для поиска залов или записи прогулки по вашему запросу. Маршруты хранятся на устройстве до удаления."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم موقعك للعثور على صالات قريبة أو لتسجيل مسار مشي عندما تبدأه. تبقى المسارات على جهازك حتى تحذفها."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa tu ubicación para encontrar gimnasios o grabar una ruta cuando la inicias. Las rutas quedan en tu dispositivo hasta que las eliminas."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa la posizione per trovare palestre o registrare un percorso quando lo avvii. I percorsi restano sul dispositivo finché non li elimini."
+          }
+        }
+      }
+    },
+    "NSMotionUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يقرأ PushOrPull خطوات هذا iPhone لتحديث عدّاد الخطوات أثناء فتح التطبيق."
+          }
+        },
+        "az": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PushOrPull tətbiq açıq olanda addım sayğacını yeniləmək üçün bu iPhone-un qeydə aldığı addımları oxuyur."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PushOrPull reads steps recorded by this iPhone to update your step counter while the app is open."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PushOrPull lee los pasos de este iPhone para actualizar el contador mientras la app está abierta."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PushOrPull legge i passi di questo iPhone per aggiornare il contatore mentre l’app è aperta."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PushOrPull читает шаги этого iPhone для обновления счётчика при открытом приложении."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PushOrPull, uygulama açıkken adım sayacını güncellemek için bu iPhone’un kaydettiği adımları okur."
+          }
+        }
+      }
+    },
+    "PushOrPull encrypted backup": {},
+    "PushOrPull shared weekly goal": {}
+  },
+  "version": "1.0"
+}
