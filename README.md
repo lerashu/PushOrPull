@@ -2,9 +2,11 @@
 
 PushOrPull is a native SwiftUI companion for everyday fitness, nutrition, and progress tracking. It supports iPhone, Apple Watch, and widgets.
 
-## Source package
+## Published source
 
-The published source package is uploaded separately as `PushOrPull-source-light.zip`. It contains the Xcode project, iPhone source, bundled app assets, tests, and documentation. Repository-file upload limits exclude nonessential visual collateral and duplicate Watch image assets from that archive.
+The repository provides the Swift source, Xcode project configuration, localization files, privacy declarations, StoreKit foundations, Watch and widget code, test suite, and release documentation in English.
+
+Large runtime image binaries are intentionally not committed through the web publishing path. They remain part of the local project package and are not required to read, audit, or review the application code. Before an App Store build, restore the image assets from the original local project directory.
 
 ## Highlights
 
