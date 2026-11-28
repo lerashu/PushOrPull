@@ -1,0 +1,546 @@
+[
+  {
+    "kind": "recipe",
+    "id": "breakfast",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing real-looking bowl of plain Greek yogurt mixed with dry rolled oats and fresh banana slices, matching a recipe containing only oats, Greek yogurt and banana. Scene: a single ceramic bowl on a warm neutral tabletop. Composition: square photo, close overhead three-quarter view, entire bowl visible, food fills most of frame, clear ingredients, clean edges usable at thumbnail size. Soft daylight, true-to-life texture. No additional nuts, berries, honey, garnishes or ingredients. No text, labels, watermark, logos, hands or interface. Photorealistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-19d29334-f4dd-419a-abe1-f826f55b8a4c.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_breakfast.imageset/food_breakfast.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "chickenBowl",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a bowl of sliced cooked chicken breast, white rice, cooked broccoli, a light olive oil dressing, garlic and lemon. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-6de852c5-3667-464b-8872-aa49e2991ce8.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_chickenBowl.imageset/food_chickenBowl.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "lentilBowl",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a warm bowl of cooked lentils, white rice and cooked broccoli with a light olive oil and lemon dressing. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-37510278-966b-45ea-aa99-4e3b8c34910b.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_lentilBowl.imageset/food_lentilBowl.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "berryOats",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of overnight oats soaked in low-fat milk and Greek yogurt with mixed berries and sliced almonds. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-d1e4c190-07ba-40d1-b0c1-6127a19d3900.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_berryOats.imageset/food_berryOats.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "avocadoToast",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of wholegrain toast topped with mashed avocado and a fully cooked egg, tomato slices and a little lemon. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-31d7969c-a88d-4107-8030-c3a2a92dd045.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_avocadoToast.imageset/food_avocadoToast.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "salmonPlate",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a plate of baked salmon fillet, boiled potatoes and cooked broccoli, a light olive oil finish and lemon. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-3f3b147b-ce8e-4674-96d5-3e78e0db3501.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_salmonPlate.imageset/food_salmonPlate.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "bananaPancakes",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of small banana oat pancakes made with egg and milk, served with mixed berries, no syrup. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-a6a80789-5d94-4bc8-a5dc-4c5fd950106a.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_bananaPancakes.imageset/food_bananaPancakes.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "cocoaPorridge",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of creamy cocoa oat porridge with low-fat milk, sliced banana and a modest swirl of peanut butter. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-30bde85c-49dc-449d-a11f-e7dccbb3eb9b.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_cocoaPorridge.imageset/food_cocoaPorridge.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "spinachOmelet",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a fully cooked spinach and tomato omelet with wholegrain toast, prepared with a little olive oil. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-a6e4b0d1-4802-4a90-9a30-e28c35199ac0.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_spinachOmelet.imageset/food_spinachOmelet.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "tunaPasta",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of wholegrain pasta with flaked canned tuna, tomatoes, garlic and olive oil, no cheese. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-476fcb7b-9719-47a4-99b8-761e9b4b25e4.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_tunaPasta.imageset/food_tunaPasta.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "quinoaChicken",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of cooked quinoa topped with sliced lemon chicken breast, sweet peppers and spinach, light olive oil and garlic. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-7b68ccca-3a6b-4ab3-bf5c-9c6d21875384.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_quinoaChicken.imageset/food_quinoaChicken.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "medChickpea",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of Mediterranean chickpea salad with cucumber, tomato and small feta cubes, olive oil and lemon dressing. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-95805d6c-fac6-436d-8725-f8298533a31c.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_medChickpea.imageset/food_medChickpea.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "turkeySkillet",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of turkey breast pieces sauteed with sweet peppers, onions and garlic, served with white rice. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-7b09e2bf-83fe-452d-87a9-dca558c4eb40.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_turkeySkillet.imageset/food_turkeySkillet.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "lentilSoup",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of thick tomato lentil soup with onion and garlic, small olive oil finish and wholegrain bread on the side. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-52a78a8d-36ba-4042-a419-b8715299a477.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_lentilSoup.imageset/food_lentilSoup.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "salmonQuinoa",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of baked salmon fillet beside cooked quinoa and cucumber slices with lemon and a small olive oil dressing. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-298cc0d3-3d76-4c06-b7d8-fa1330a9be46.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_salmonQuinoa.imageset/food_salmonQuinoa.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "chickpeaCurry",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a mild chickpea curry with tomato, spinach, Greek yogurt, garlic and white rice, no coconut milk. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-f4f838d6-1422-4de5-bfff-3490ea1af2c1.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_chickpeaCurry.imageset/food_chickpeaCurry.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "stuffedPepper",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of sweet pepper halves stuffed with cooked lentils, quinoa, tomato and feta, lightly baked. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-2f982a42-1124-4ae0-909b-83a76139e24b.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_stuffedPepper.imageset/food_stuffedPepper.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "chickenSandwich",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of wholegrain bread sandwich with fully cooked chicken breast slices, avocado, tomato and plain Greek yogurt spread. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-be9dc6a8-ae60-40a9-a1ad-020c50339cb7.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_chickenSandwich.imageset/food_chickenSandwich.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "potatoEggSalad",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of salad of boiled potatoes, fully cooked eggs, cucumber and plain Greek yogurt lemon dressing. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-9195e932-f37d-4cdd-bbf2-d535abe02d01.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_potatoEggSalad.imageset/food_potatoEggSalad.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "vegetablePasta",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of wholegrain pasta with cooked broccoli, tomatoes, feta, garlic and a light olive oil sauce. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-af1fa195-bc62-482a-9ec0-8ceed4cc572f.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_vegetablePasta.imageset/food_vegetablePasta.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "berryParfait",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a clear glass parfait layered with plain Greek yogurt, mixed berries, rolled oats and chopped almonds. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-db8526fa-3d82-4eb5-9851-c37f53d6ef72.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_berryParfait.imageset/food_berryParfait.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "appleYogurt",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a bowl of plain Greek yogurt topped with apple slices and chopped almonds. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-59148311-5bc9-4ac3-b76a-7e67ae93a79b.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_appleYogurt.imageset/food_appleYogurt.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "hummusToast",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of wholegrain toast spread with homemade chickpea hummus made with olive oil lemon and garlic, with cucumber slices. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-2e325546-ff9e-4ade-ad26-bb1c7ab0f24f.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_hummusToast.imageset/food_hummusToast.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "bananaSmoothie",
+    "prompt": "Use case: photorealistic-natural. Asset type: food photograph bundled into an iOS recipe app. Primary request: an appetizing photorealistic image of a single glass of chocolate banana smoothie containing banana, low-fat milk, Greek yogurt, peanut butter and cocoa, no cream. Scene: a single plated serving or bowl on a warm neutral tabletop. Composition: square close overhead three-quarter view, entire plate or bowl visible, dish fills most of frame with a little breathing room, clearly identifiable ingredients. True food texture, soft daylight, clean styling. Use ONLY the ingredients explicitly listed above; no added sauces, herbs, toppings, drinks or decorative side dishes. No text, labels, watermark, logos, hands or interface. Natural realistic editorial food photography.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-43dd22b0-f586-46cf-b3be-78d61979bdda.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_bananaSmoothie.imageset/food_bananaSmoothie.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "squat",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: bodyweight squat, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: upright standing with feet shoulder width and arms forward. RIGHT PANEL second position: controlled squat with hips and knees bent and both heels on floor. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-30ea570a-37d6-45b2-a058-a8828f999cfa.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_squat.imageset/exercise_squat.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "pushup",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: floor push-up, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: top plank on hands with head hips and ankles in one straight line. RIGHT PANEL second position: lowered push-up with elbows bent, chest just above floor and torso still straight. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-526bb861-329e-4e69-812d-efab04127d6a.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_pushup.imageset/exercise_pushup.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "walk",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: brisk walking, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: upright standing, both feet next to one another, hands EMPTY. RIGHT PANEL second position: one normal walking stride, left foot ahead, opposite right arm ahead, hands EMPTY. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with NO weights or equipment, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification. Critical: unweighted bodyweight exercise, completely EMPTY hands, no dumbbells, no bars. Both panels use the SAME camera direction and person orientation. Left panel is setup, right panel is execution; poses must be clearly different. For side plank specifically, LEFT hips rest on floor, RIGHT hips are lifted off floor; feet point in SAME screen direction in both panels.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-5ef092ce-8a2a-43c7-9ac5-d8366ac55c99.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_walk.imageset/exercise_walk.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "plank",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: forearm plank, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: kneeling setup with elbows under shoulders on forearms. RIGHT PANEL second position: straight forearm plank with knees lifted, body aligned head to heels; no back sag. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-c76ee136-df67-4b43-b0e0-e831f7f38eaa.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_plank.imageset/exercise_plank.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "lunge",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: forward bodyweight lunge, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: upright split stance one foot ahead. RIGHT PANEL second position: lowered split stance front knee bent and rear knee just above floor; stable front foot. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with NO weights or equipment, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification. Critical: unweighted bodyweight exercise, completely EMPTY hands, no dumbbells, no bars. Both panels use the SAME camera direction and person orientation. Left panel is setup, right panel is execution; poses must be clearly different. For side plank specifically, LEFT hips rest on floor, RIGHT hips are lifted off floor; feet point in SAME screen direction in both panels.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-b4b6f6a4-f63f-49e2-aad3-eb5983e626d0.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_lunge.imageset/exercise_lunge.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "gluteBridge",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: glute bridge, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: lying on back, knees bent, both feet planted, hips on mat. RIGHT PANEL second position: hips lifted forming straight shoulder-to-knee line; upper back on mat, no excessive arch. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-db8072e5-f5d7-4ce5-b6b4-4f54a54775a1.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_gluteBridge.imageset/exercise_gluteBridge.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "calfRaise",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: standing calf raise, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing heels flat with one hand lightly holding a stable rail. RIGHT PANEL second position: heels raised onto balls of feet without leaning, hand on same rail. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-18b8e9b8-161c-42d2-8b78-767953522a99.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_calfRaise.imageset/exercise_calfRaise.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "deadBug",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dead bug, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: lying supine arms vertical, thighs vertical knees bent 90 degrees. RIGHT PANEL second position: left arm reaches overhead and opposite right leg extends near floor; other arm and leg stay in starting position, lower back neutral. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-aa5056ee-7e1a-476c-b8be-ef70708d06a6.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_deadBug.imageset/exercise_deadBug.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "birdDog",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: bird dog, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: hands and knees on mat, wrists under shoulders knees under hips. RIGHT PANEL second position: one arm forward and opposite leg backward extended horizontally, level hips, no twist. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-5923e204-2038-4b45-9e3a-b27d67e57b64.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_birdDog.imageset/exercise_birdDog.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "sidePlank",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: side plank, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: side lying supported on one forearm, elbow under shoulder, legs stacked. RIGHT PANEL second position: hips raised, same elbow support, body aligned head to feet, free hand on hip. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with NO weights or equipment, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification. Critical: unweighted bodyweight exercise, completely EMPTY hands, no dumbbells, no bars. Both panels use the SAME camera direction and person orientation. Left panel is setup, right panel is execution; poses must be clearly different. For side plank specifically, LEFT hips rest on floor, RIGHT hips are lifted off floor; feet point in SAME screen direction in both panels.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-d391fb77-ae8b-443e-8db5-ec6692e0a193.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_sidePlank.imageset/exercise_sidePlank.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "wallPushup",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: wall push-up, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing a step from wall with palms on wall shoulder height and straight elbows. RIGHT PANEL second position: elbows bent as aligned body leans toward wall, heels stable, no bent waist. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-66bc0580-24c1-4680-9e15-3f867a5513bd.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_wallPushup.imageset/exercise_wallPushup.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "reverseLunge",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: reverse bodyweight lunge, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: upright neutral stance feet hip width. RIGHT PANEL second position: one foot stepped back, knees bent in controlled reverse lunge, front heel planted. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with NO weights or equipment, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification. Critical: unweighted bodyweight exercise, completely EMPTY hands, no dumbbells, no bars. Both panels use the SAME camera direction and person orientation. Left panel is setup, right panel is execution; poses must be clearly different. For side plank specifically, LEFT hips rest on floor, RIGHT hips are lifted off floor; feet point in SAME screen direction in both panels.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-8bd53d15-9d85-43b3-a433-00cae23f1c5e.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_reverseLunge.imageset/exercise_reverseLunge.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "march",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: marching in place, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: upright stance with BOTH feet planted, arms relaxed. RIGHT PANEL second position: right knee raised gently to hip height, opposite left arm forward; left foot remains planted. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with NO weights or equipment, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification. Critical: unweighted bodyweight exercise, completely EMPTY hands, no dumbbells, no bars. Both panels use the SAME camera direction and person orientation. Left panel is setup, right panel is execution; poses must be clearly different. For side plank specifically, LEFT hips rest on floor, RIGHT hips are lifted off floor; feet point in SAME screen direction in both panels.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-464132c3-45ef-4005-83a2-aaf7c0e64955.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_march.imageset/exercise_march.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "gobletSquat",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: goblet squat, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: upright stance holding ONE dumbbell securely vertically close to chest with BOTH hands. RIGHT PANEL second position: controlled squat, same ONE dumbbell held at chest, heels down and neutral spine. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-aa3e1d20-d2ae-483d-85c9-3c9583fb0e77.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_gobletSquat.imageset/exercise_gobletSquat.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "dbRDL",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dumbbell Romanian deadlift, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: upright holding TWO small dumbbells beside front of thighs, soft knees. RIGHT PANEL second position: hips hinged backward, dumbbells close to shins, knees mildly bent, straight neutral spine, not squatting deeply. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-6b72ae9c-05c3-4fbb-83db-da596044a68b.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_dbRDL.imageset/exercise_dbRDL.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "dbBench",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dumbbell bench press, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: lying on stable flat bench, feet on floor, TWO dumbbells above chest with nearly straight elbows. RIGHT PANEL second position: same bench, elbows bent and dumbbells lowered alongside chest with forearms vertical. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-3561d4da-f910-49f1-a4c0-c548a2025aeb.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_dbBench.imageset/exercise_dbBench.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "floorPress",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dumbbell floor press, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: lying on floor with knees bent, TWO dumbbells above chest, nearly straight arms. RIGHT PANEL second position: upper arms gently at floor, elbows bent, forearms vertical, weights above elbows. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-26cf889c-316e-4df2-bf2f-222c2f97b2d9.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_floorPress.imageset/exercise_floorPress.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "dbRow",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: one-arm dumbbell row, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: neutral hinged torso, one hand supported on stable bench, other arm holding ONE dumbbell hanging under shoulder. RIGHT PANEL second position: same supported posture with loaded elbow drawn toward hip, ONE dumbbell near lower ribs; no torso rotation. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-8cc4c6fc-ac60-4e3b-ba7b-ea42ebf93367.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_dbRow.imageset/exercise_dbRow.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "shoulderPress",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: standing dumbbell shoulder press, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing neutral torso holding TWO dumbbells at shoulder height, forearms vertical. RIGHT PANEL second position: TWO dumbbells pressed overhead with nearly straight arms, no back arch. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-fc5f6aa5-cfc0-4df5-80b0-5d4841ffda71.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_shoulderPress.imageset/exercise_shoulderPress.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "lateralRaise",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dumbbell lateral raise, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing holding TWO light dumbbells beside hips with soft elbows. RIGHT PANEL second position: arms raised out to sides near shoulder height with soft elbows, palms toward floor, no shrugging. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-8fe2ccfe-c9d2-4189-9550-f647cbe8de72.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_lateralRaise.imageset/exercise_lateralRaise.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "dbLunge",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dumbbell lunge, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: stable split stance holding TWO small dumbbells by sides. RIGHT PANEL second position: lowered lunge with dumbbells by sides, front heel planted and torso upright. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-2fcf9a23-4f09-4dcc-bc43-82c6f1d5ee6c.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_dbLunge.imageset/exercise_dbLunge.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "tricepsExtension",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: two-hand overhead dumbbell triceps extension, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing ONE light dumbbell held securely by BOTH hands overhead with elbows almost extended. RIGHT PANEL second position: same ONE dumbbell lowered behind head by bending elbows, upper arms remain near ears; no arch. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-2f3b2844-3aba-4179-bcf4-a31516b79e77.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_tricepsExtension.imageset/exercise_tricepsExtension.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "hammerCurl",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dumbbell hammer curl, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing TWO light dumbbells beside thighs, palms facing inward. RIGHT PANEL second position: elbows flexed with dumbbells near shoulders and SAME neutral inward grip, upper arms steady. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-afbaceab-3f73-4193-95a3-0c97f7645450.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_hammerCurl.imageset/exercise_hammerCurl.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "bicepsCurl",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: dumbbell biceps curl, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing TWO light dumbbells beside thighs, palms facing forward, elbows near sides. RIGHT PANEL second position: elbows flexed with dumbbells near shoulders; upper arms stay beside torso, no swinging. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-6fcc92ca-0cd9-4b50-b1f4-45213fcee30a.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_bicepsCurl.imageset/exercise_bicepsCurl.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "benchPress",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: barbell bench press, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: lying on flat bench inside rack with safety supports, feet on floor, hands on ONE horizontal unbranded lightly loaded barbell above chest, forearms vertical. RIGHT PANEL second position: same safe rack, elbows bent, barbell lowered just above chest without bouncing, wrists over elbows. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-9847f8e8-865f-4c93-929f-2491fcfaaccf.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_benchPress.imageset/exercise_benchPress.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "barbellSquat",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: barbell back squat, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing inside rack with visible safety arms, ONE horizontal lightly loaded bar across upper back NOT neck, hands gripping both sides. RIGHT PANEL second position: controlled back squat inside same rack, bar remains across upper back, feet planted, spine neutral. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-a9dd96d5-3b07-4bfa-8cc3-51438a481e60.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_barbellSquat.imageset/exercise_barbellSquat.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "barbellRDL",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: barbell Romanian deadlift, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing holding ONE horizontal lightly loaded barbell close to front thighs, knees soft. RIGHT PANEL second position: hip hinge with bar close to shins, back neutral, knees only mildly bent, no deep squat. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-94d4c478-baa4-4f5f-b258-cc7281b63e9f.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_barbellRDL.imageset/exercise_barbellRDL.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "legPress",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: seated horizontal leg press, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: seated on realistic horizontal leg-press machine, back supported, feet on single footplate, knees bent comfortably. RIGHT PANEL second position: same machine footplate pressed forward, knees almost extended but not locked, hips and back remain supported. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-9f7a7bfe-3525-4e09-b5eb-36c4a6ab2ecf.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_legPress.imageset/exercise_legPress.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "legCurl",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: prone lying leg curl, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: lying face down on padded leg-curl machine, legs nearly straight, roller above heels. RIGHT PANEL second position: knees flexed drawing heels upward against same padded roller; thighs and hips remain on bench. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-a19b1db0-817a-4a80-9f9b-388b268574b3.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_legCurl.imageset/exercise_legCurl.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "legExtension",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: seated leg extension, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: seated on leg-extension machine with knee aligned with pivot, knees bent and padded roller above ankles. RIGHT PANEL second position: lower legs extended forward nearly straight but not locked, same seat and pivot, hips supported. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-d0e6ea80-6f21-4346-a11e-17eaecd6dac9.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_legExtension.imageset/exercise_legExtension.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "latPulldown",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: front lat pulldown, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: seated with thighs under pads, hands on ONE wide bar overhead, nearly extended arms, torso upright. RIGHT PANEL second position: same bar pulled to upper chest IN FRONT of body, elbows directed downward, never behind neck. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-66c30ca5-e641-4f44-88ef-cf6eaa41443b.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_latPulldown.imageset/exercise_latPulldown.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "seatedRow",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: seated cable row, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: seated with feet braced, knees softly bent, neutral back, both hands on one cable handle with arms forward. RIGHT PANEL second position: same handle pulled to lower ribs with elbows near sides, upright stable torso, cable clearly attached to low pulley. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-7c728c54-0ac4-4768-abf0-22d29540aa18.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_seatedRow.imageset/exercise_seatedRow.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "facePull",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: standing cable face pull, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing facing pulley at FACE HEIGHT, both hands on rope ends, arms forward, neutral torso. RIGHT PANEL second position: rope pulled toward face with hands beside temples and elbows comfortably out, no torso swing, same face-height pulley. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-513c2142-6a67-41e9-a6ef-a94a254c8497.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_facePull.imageset/exercise_facePull.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "chestPress",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: seated machine chest press, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: seated on chest-press machine, back supported, handles at chest height, elbows bent. RIGHT PANEL second position: same machine handles pushed forward almost straight arms, shoulders stay supported. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-cc66e013-8b90-442b-93d3-7a3deeb64512.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_chestPress.imageset/exercise_chestPress.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "tricepsPushdown",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: standing cable triceps pushdown, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing at HIGH pulley, both hands on one short cable bar near lower chest, elbows bent and close to sides. RIGHT PANEL second position: elbows extended downward with handle near upper thighs, upper arms remain beside torso, cable still attached overhead. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-20a71856-0271-411b-bcef-7ff30645e2fb.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_tricepsPushdown.imageset/exercise_tricepsPushdown.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "treadmill",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: treadmill walking, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: adult walking on realistic treadmill at gentle pace with natural upright posture, left leg forward. RIGHT PANEL second position: same treadmill natural walking stride with right leg forward, hands free and no unsafe running. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-de664643-868b-4112-97b5-71a218166688.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_treadmill.imageset/exercise_treadmill.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "bike",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: stationary cycling, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: seated on stationary bicycle, hands lightly on handlebar, saddle appropriate, one pedal low with knee slightly bent. RIGHT PANEL second position: same bicycle opposite pedal low, knees aligned with feet, torso relaxed and no excessive reach. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-42b48c8f-132f-48f4-a6b9-033bc93bd3de.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_bike.imageset/exercise_bike.jpg"
+  },
+  {
+    "kind": "exercise",
+    "id": "elliptical",
+    "prompt": "Use case: scientific-educational. Asset type: a realistic illustrated exercise instruction image for an iOS fitness app. Primary request: elliptical trainer, shown clearly in TWO equal side-by-side panels of ONE exercise; same fictional adult athletic demonstrator, same camera, same equipment. LEFT PANEL setup: standing upright on realistic elliptical machine with feet on pedals, hands lightly on handles, left pedal forward. RIGHT PANEL second position: same machine opposing stride with right pedal forward, feet fully on pedals, relaxed shoulders. Style: realistic high-quality 3D sports-training illustration, believable human anatomy, natural joints and hands, moderate ordinary build, orange fitted sports shirt and charcoal shorts, athletic shoes where appropriate. Clean pale neutral studio background, soft light, side or three-quarter viewpoint best revealing joints and movement. Composition: wide landscape aspect ratio 2:1, full body and necessary equipment fully visible in EACH panel, no crop of head/hands/feet, clear 8% margin, subtle vertical separation. Show technically controlled posture with light unbranded weights, no extreme loads or strain. Exactly one person per panel, representing two states of same movement, no extra limbs, no floating disconnected equipment, correct equipment cables and support contact. No text, arrows, numbers, labels, watermark, logos or UI. Do not imply medical certification.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-7e083b87-7d2f-4578-8676-34657c6e8afd.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/exercise_elliptical.imageset/exercise_elliptical.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "turkeySandwich",
+    "prompt": "Photorealistic editorial food photograph for a recipe app: wholegrain bread sandwich with cooked turkey, tomato, cucumber and plain yogurt sauce. One serving on neutral warm tabletop, close overhead three-quarter view, square composition with entire bowl or glass visible. Soft daylight, appetizing real food texture. Only the specified ingredients, no extra garnishes, utensils, text, watermark, hands or branding.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-42dc4de9-3a7d-441f-b975-a85ea8119ce9.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_turkeySandwich.imageset/food_turkeySandwich.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "spinachEggRice",
+    "prompt": "Photorealistic editorial food photograph for a recipe app: cooked rice topped with fully cooked scrambled egg, spinach and tomato, cooked with olive oil. One serving on neutral warm tabletop, close overhead three-quarter view, square composition with entire bowl or glass visible. Soft daylight, appetizing real food texture. Only the specified ingredients, no extra garnishes, utensils, text, watermark, hands or branding.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-a2c357d9-9609-4d00-9651-f98466d67370.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_spinachEggRice.imageset/food_spinachEggRice.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "tunaPotato",
+    "prompt": "Photorealistic editorial food photograph for a recipe app: boiled potato and tuna salad with cucumber, tomato, olive oil and lemon. One serving on neutral warm tabletop, close overhead three-quarter view, square composition with entire bowl or glass visible. Soft daylight, appetizing real food texture. Only the specified ingredients, no extra garnishes, utensils, text, watermark, hands or branding.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-aa0a20d8-11ad-4bd3-b6c8-b435667e5d6d.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_tunaPotato.imageset/food_tunaPotato.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "chickpeaQuinoa",
+    "prompt": "Photorealistic editorial food photograph for a recipe app: warm cooked chickpea and quinoa bowl with broccoli, olive oil and lemon. One serving on neutral warm tabletop, close overhead three-quarter view, square composition with entire bowl or glass visible. Soft daylight, appetizing real food texture. Only the specified ingredients, no extra garnishes, utensils, text, watermark, hands or branding.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-2334f3a4-0bb9-4547-8e7e-ae7f889729a7.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_chickpeaQuinoa.imageset/food_chickpeaQuinoa.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "appleOvernight",
+    "prompt": "Photorealistic editorial food photograph for a recipe app: overnight rolled oats with milk and Greek yogurt topped with apple slices and almonds. One serving on neutral warm tabletop, close overhead three-quarter view, square composition with entire bowl or glass visible. Soft daylight, appetizing real food texture. Only the specified ingredients, no extra garnishes, utensils, text, watermark, hands or branding.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-3ab3031b-0003-48e0-bd50-7f25a13f00fb.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_appleOvernight.imageset/food_appleOvernight.jpg"
+  },
+  {
+    "kind": "recipe",
+    "id": "berrySmoothie",
+    "prompt": "Photorealistic editorial food photograph for a recipe app: a glass of blended berries, banana, milk and Greek yogurt smoothie. One serving on neutral warm tabletop, close overhead three-quarter view, square composition with entire bowl or glass visible. Soft daylight, appetizing real food texture. Only the specified ingredients, no extra garnishes, utensils, text, watermark, hands or branding.",
+    "path": "/Users/rashadsujayev/.codex/generated_images/01a10b1a-eee2-7963-8ed9-978b5f913234/exec-d7128af3-53ec-4b1a-ba13-a9252bd926bf.png",
+    "toolMode": "built-in image_gen text-to-image",
+    "bundledAsset": "PushOrPull/Assets.xcassets/food_berrySmoothie.imageset/food_berrySmoothie.jpg"
+  }
+]
